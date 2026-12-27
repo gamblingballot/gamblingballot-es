@@ -2,7 +2,7 @@
 
 97 casinos online y casas de apuestas con licencia de la DGOJ en España, valorados por jugadores. Sin afiliación ni puestos pagados. Mayores de 18 años.
 
-**[Página web](https://rankup-webdev.github.io/gamblingballot-es/)** · **[Abrir la app](https://gamblingballot-es.pages.dev/)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp)** · [Dirección General de Ordenación del Juego (DGOJ)](https://www.ordenacionjuego.es/operadores-juego/operadores-licencia/operadores)
+**[Página web](https://rankup-webdev.github.io/gamblingballot-es/)** · **[Abrir la app](https://gamblingballot-es.pages.dev/?src=readme)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp=readme)** · [Dirección General de Ordenación del Juego (DGOJ)](https://www.ordenacionjuego.es/operadores-juego/operadores-licencia/operadores)
 
 > El juego es ocio de pago y a la larga gana el operador. Fija antes un límite, no intentes recuperar pérdidas y no pidas dinero para jugar. Solo mayores de 18 años. Si el juego deja de ser divertido, hay ayuda gratuita y confidencial: [FEJAR](https://fejar.org/) (900 200 225)
 
@@ -54,7 +54,7 @@ No. El orden depende solo de los votos y el proyecto no tiene acuerdos de afilia
 
 ### ¿Se guardan mis datos de Telegram?
 
-No. Con cada voto guardamos un código creado a partir de tu ID de Telegram. No guardamos el propio ID, tu nombre ni tu dirección IP.
+No. Con cada voto o petición de marca guardamos un código creado a partir de tu ID de Telegram. No guardamos el propio ID, tu nombre ni tu dirección IP.
 
 ## El mismo proyecto en otros países
 
