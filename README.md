@@ -30,6 +30,12 @@ El Registro General de Interdicciones de Acceso al Juego (RGIAJ) te permite pedi
 
 Si el juego te preocupa, a ti o a alguien cercano, FEJAR atiende en el 900 200 225. La llamada es gratuita.
 
+## 97 marcas con licencia en el registro
+
+1xBet · 44Aces · 888casino · 888sport · Admiralbet · AHTI Games · AupaBet · BacanaPlay · bet365 · bet777 · Betfair · Betinia · Betsson · Betway · Botemanía · bwin · Casino Barcelona · Casino Gran Madrid · Casino Gran Vía · Casino Marbella · Casino Pause&Play · Casino777 · Casumo · Codere · Dafabet · DAZN Bet · eBingo · efbet · Eldorado Casino · Emotiva · Enracha · EUcasino · Fuego Casino · GeckoPlay · Genting Casino · Golden Bull · GoldenPark · Gratogana · ICE36 · Interwetten · JOKERBET · Juegging · Kirolbet · LeoVegas · Lord Ping · Loterías y Apuestas del Estado · Luckia · Lucky Casino · Lucky Vegas · Luna Casino · Marathonbet · MARCA Apuestas · MARCA Casino · Mega Casino · Metal Casino · Monopoly Casino · Mr Green · OlyBet · One Casino · OnePlay Casino · Paf · PartyCasino · PASTÓN · Pause&Play Bet · Piñata Casino · Platincasino · PlayJango · PlayKasino · PlayToro · PlayUZU · PokerStars · Prime Casino · Regency Casino · RETAbet · Royale500 · Slingo Casino · SlotsMagic · SlotStars · Sol Casino · SpeedyBet · Spin Genie · Sportium · Swift Casino · TikiTakaPlay · TodoSlots · tombola · TonyBet · Tuzoca · VERSUS · Videoslots · William Hill · Winamax · YAASS Casino · YoBingo · YoCasino · YoSports · ZEbet
+
+Fuente: Dirección General de Ordenación del Juego (DGOJ), consultada el 27 de diciembre de 2026. El orden es alfabético y estar en la lista no es una recomendación.
+
 ## Cómo funciona la valoración de los jugadores
 
 La app reparte las marcas como una baraja y hace una sola pregunta sobre cada una: ¿la recomendarías? Desliza a la derecha para decir que sí, a la izquierda para decir que no y hacia abajo si nunca has jugado ahí. Las marcas que no conoces no cuentan, así que nadie tiene que adivinar. La página web muestra los diez primeros puestos en este momento, leídos directamente de la app.
